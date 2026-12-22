@@ -2,7 +2,7 @@
 
 > 把**待办、笔记、书签、会话统计、服务器状态**收进 DeepSeek Harness 右侧栏的一个 tab 里。
 
-![license](https://img.shields.io/badge/license-MIT-green)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 ![dsh](https://img.shields.io/badge/DSH-%E2%89%A5%200.2.0--rc.2-8A8A8A)
 
 个人工作台 —— 一个 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）侧边栏插件。它通过 [dsh-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) 注册一个侧边栏页面，五个面板在**同一个 tab 里切换**，不占你一整个右栏。
@@ -448,4 +448,4 @@ client bundle 的三条硬规则（由 `tsdown.config.ts` 强制）：
 
 ## 许可
 
-MIT —— 跟随 better-sidebar 与生态主流。见 [LICENSE](LICENSE)。
+MITNC-1.0 —— 排除 Anthropic，source-available。见 [LICENSE](LICENSE)。
